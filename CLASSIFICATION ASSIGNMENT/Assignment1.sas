@@ -98,7 +98,7 @@ data work.training3;
 	set work.training2;
 	if deposit = 'yes' then deposit3 = 1;
 		else deposit3 = 0;
-	if default = 'ye' then default3 = 1;
+	if default = 'yes' then default3 = 1;
 		else default3 = 0;
 	if loan = 'yes' then loan3 = 1;
 		else loan3 = 0;
